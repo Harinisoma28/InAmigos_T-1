@@ -45,13 +45,13 @@ Download or create images for:
 
 ## Features
 
-✅ Clean, beginner-friendly design
-✅ Fully responsive (works on mobile, tablet, desktop)
-✅ Color scheme: Blue (#1e5a96), Green (#2e8b57), and White
-✅ Professional yet suitable for internship submission
-✅ No JavaScript - pure HTML & CSS
-✅ No complex animations or components
-✅ All required sections:
+*Clean, beginner-friendly design
+*Fully responsive (works on mobile, tablet, desktop)
+*Color scheme: Blue (#1e5a96), Green (#2e8b57), and White
+*Professional yet suitable for internship submission
+*No JavaScript - pure HTML & CSS
+*No complex animations or components
+*All required sections:
    - Header with navigation
    - Hero section
    - About Us
